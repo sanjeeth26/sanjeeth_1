@@ -27,7 +27,7 @@ const FACTS = [
   ['Target role', 'GTM Lead · Growth / Performance Marketer'],
   ['Experience', '2+ years · 5 brands · real estate, auto, tech, agency'],
   ['Based in', 'Bengaluru, India'],
-  ['Education', 'BCA, Cyber Security (pursuing) · UI/UX certification'],
+  ['Education', 'BCA, Cyber Security, Manipal University Jaipur (pursuing) · UI/UX certification'],
 ];
 const PROOF = [['13', 'ad creatives'], ['4', 'hoarding sites'], ['3 + 1', 'newspapers + TV'], ['4', 'AI reels']];
 
