@@ -29,7 +29,7 @@ const FACTS = [
   ['Based in', 'Bengaluru, India'],
   ['Education', 'BCA, Cyber Security, Manipal University Jaipur (pursuing) · UI/UX certification'],
 ];
-const PROOF = [['13', 'ad creatives'], ['4', 'hoarding sites'], ['3 + 1', 'newspapers + TV'], ['4', 'AI reels']];
+const PROOF = [['500+', 'leads generated'], ['₹25', 'cost per lead'], ['50', 'event bookings'], ['45%', 'media cost saved'], ['13', 'ad creatives'], ['4', 'hoarding sites'], ['3 + 1', 'newspapers + TV'], ['4', 'AI reels']];
 
 const Ic = ({ d }) => <svg className="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{d}</svg>;
 const DOC = <><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15l3 3 3-3"/></>;
