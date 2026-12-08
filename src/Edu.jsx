@@ -13,7 +13,7 @@ const EDU = [
   { y:'2024 – 2025', k:'Certification', t:'UI/UX Design Certification', o:'SDLC Institute, Coimbatore', i:PEN,
     d:'User-centred design, layouts and visual hierarchy. I use it in landing pages, ad creatives and this website.',
     tags:['User research','Wireframing','Visual hierarchy','Figma'] },
-  { y:'Currently pursuing', k:'Degree', t:'BCA, Cyber Security', o:'Bachelor of Computer Applications', i:SHIELD, now:true,
+  { y:'Currently pursuing', k:'Degree', t:'BCA, Cyber Security', o:'Bachelor of Computer Applications · Manipal University Jaipur', i:SHIELD, now:true,
     d:'Computer applications with a cyber security focus. It helps me work confidently with tracking, data and the tech side of marketing.',
     tags:['Computer applications','Cyber security','Data & privacy'] },
 ];
