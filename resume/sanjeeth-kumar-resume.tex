@@ -1,0 +1,152 @@
+%==================================================================
+%  Sanjeeth Kumar -- Resume
+%  Overleaf: paste this into resume.tex / main.tex
+%  Compiler: pdfLaTeX (Overleaf default)
+%
+%  Adding numbers later: put them straight into a bullet, e.g.
+%  "...lead-generation campaigns, generating 400+ leads at INR 120 per lead"
+%==================================================================
+\documentclass[letterpaper,10pt]{article}   % for A4: change letterpaper to a4paper
+
+%---------- Packages ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}                         % monospace font for phone / email
+\usepackage{helvet}                          % Helvetica body font
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[top=0.35in,bottom=0.35in,left=0.45in,right=0.45in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+
+%---------- Layout ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+% Section heading: bold, with a line under it
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{3pt}{4pt}
+
+% Bullet lists: tight spacing, small gap after each block
+\newcommand{\listgap}{\par\vspace{3pt}}
+\setlist[itemize]{leftmargin=1.5em, label=\textbullet, topsep=1pt,
+  itemsep=0pt, parsep=0pt, partopsep=0pt, after=\listgap}
+
+%---------- Commands ----------
+% \job{Company}{Dates}{Role}{Location}
+\newcommand{\job}[4]{%
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill #4\par}
+
+% \campaign{Bold title}{Context}{Date}
+\newcommand{\campaign}[3]{\textbf{#1} #2\hfill #3\par}
+
+% \edu{Degree}{Institution}{Year}
+\newcommand{\edu}[3]{\textbf{#1} -- \textit{#2}\hfill #3\par\vspace{1pt}}
+
+%==================================================================
+\begin{document}
+
+%---------- Header ----------
+\begin{center}
+  {\Huge\bfseries Sanjeeth Kumar}\\[4pt]
+  {\small Performance \& Growth Marketer \textbar{} Meta \& Google Ads \textbar{}
+   Lead Generation \textbar{} Branding \& GTM \textbar{} Ad Creative \& Video \textbar{}
+   Bengaluru, India}\\[3pt]
+  {\small
+   \faPhone\ \texttt{+91 7845692501} \textbar{}
+   \faEnvelope\ \href{mailto:2023sanjeeth@gmail.com}{\texttt{2023sanjeeth@gmail.com}} \textbar{}
+   \faLinkedin\ \href{https://linkedin.com/in/sanjeeth-kumar-s-n}{\underline{linkedin.com/in/sanjeeth-kumar-s-n}} \textbar{}
+   \faFolder\ \href{https://drive.google.com/drive/folders/1yYnsy01--KET6TybK1a1zKqZ3tM5W8T8?usp=drive_link}{\underline{Portfolio}} \textbar{}
+   \faGlobe\ \href{https://sanjeeth.vercel.app/}{\underline{sanjeeth.vercel.app}}}
+\end{center}
+\vspace{-8pt}
+
+%---------- Summary ----------
+\section{PROFESSIONAL SUMMARY}
+Performance and growth marketer with 2+ years in marketing and creative, including 1+ year running
+paid lead generation. Ran Meta and Google Ads for a luxury senior living launch that brought in 500+ leads
+at INR 25 per lead, and drove 50 bookings from a 3-day launch event. Placed newspaper ads in The Times of
+India, Dinamalar and Daily Thanthi; coordinated TV campaigns with Shankara TV. Covers the full funnel from
+branding and GTM to lead nurturing, with ad creatives and video made in-house.
+
+%---------- Skills ----------
+\section{CORE SKILLS}
+\noindent{\small
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{1.2em}}>{\raggedright\arraybackslash}X@{}}
+Performance Marketing & Meta Ads, Google Ads (Search, Display, YouTube), Retargeting, A/B Testing \\
+Lead Generation       & Meta Lead Ads, Landing Pages, Google Forms, Typeform, WhatsApp Business, Lead Nurturing \\
+Branding \& GTM       & Brand Positioning, Brand Awareness, Go-to-Market Planning, Launch \& Event Marketing \\
+Integrated Media      & ATL \& BTL, Newspaper \& TV Advertising, Hoardings, Media Planning, Vendor Negotiation \\
+Analytics \& CRM      & GA4, Google Tag Manager, Meta Pixel, Looker Studio, HubSpot, Semrush \\
+Creative              & Photoshop, Illustrator, Premiere Pro, After Effects, Figma, CapCut \\
+\end{tabularx}}
+
+%---------- Experience ----------
+\section{EXPERIENCE}
+
+\job{AVG Primetech}{July 2026 -- Present}{Video Editor -- Creative \& Marketing Support}{Bengaluru, Karnataka}
+\begin{itemize}
+  \item Produce 15+ ad-ready promotional and social videos a month for Instagram, YouTube and paid campaigns
+  \item Deliver motion graphics, colour correction and audio mixing that raise the creative quality of paid and organic marketing
+  \item Design graphics and promotional assets for ongoing campaigns
+\end{itemize}
+
+\job{AutoWelkin}{May 2026 -- July 2026}{Social Media Marketing Executive}{Coimbatore, Tamil Nadu}
+\begin{itemize}
+  \item Owned content planning, creative development and scheduling for an automotive brand, publishing 30+ posts a month
+  \item Shot and edited reels and short-form video with voice-overs, growing engagement by 70\% in 2 months
+  \item Shaped content strategy and engagement campaigns, and supported business development
+\end{itemize}
+
+\job{StepsStone Promoters Pvt. Ltd. (Aalam Senior Living)}{Nov. 2025 -- May 2026}{Junior Marketing Head \& Graphic Designer}{Pollachi, Tamil Nadu}
+\begin{itemize}
+  \item Led integrated marketing for a luxury senior living brand across digital, print, TV, ATL and BTL channels
+  \item Ran Meta and Google Ads lead-generation campaigns: 500+ leads at INR 25 per lead, converting to 30 site visits
+  \item Placed newspaper ads in The Times of India, Dinamalar and Daily Thanthi; coordinated TV campaigns with Shankara TV
+  \item Negotiated quotations with advertising vendors, cutting media costs by 45\%, and managed media specs and placements
+  \item Ran market and competitor analysis to guide campaign decisions; built content calendars and designed campaign assets
+\end{itemize}
+
+\job{Onespace Graphics}{Oct. 2024 -- Oct. 2025}{Graphic Designer \& Video Content Creator}{Coimbatore, Tamil Nadu}
+\begin{itemize}
+  \item Designed 600+ marketing creatives, social media graphics and branding materials for client campaigns
+  \item Edited brand videos and produced visual assets for promotional and advertising campaigns
+\end{itemize}
+
+%---------- Freelance ----------
+\section{FREELANCE CONSULTING}
+
+\job{TS Techy Pvt. Ltd.}{Nov. 2025 -- Present}{Marketing \& Business Development Consultant (Project-based)}{Remote}
+\begin{itemize}
+  \item Advise 5+ clients on digital marketing strategy, lead generation and go-to-market plans tied to their business goals
+  \item Build marketing service proposals, pricing and quotations that support new business and commercial planning
+  \item Recommend the channel mix (Meta, Google, SEO, social) and campaign approach for each client brief
+\end{itemize}
+
+%---------- Key Campaigns ----------
+\section{KEY CAMPAIGNS}
+
+\campaign{Srinivasa Palms Phase 2 -- Mid-Launch Special Offer Event}{(Aalam Senior Living)}{13--15 Mar. 2026}
+\begin{itemize}
+  \item Promoted a 3-day launch event at Fairfield by Marriott, Coimbatore, across Meta Ads, Google Ads, print, TV and on-ground, driving 500 leads, 450 walk-ins and 50 bookings
+\end{itemize}
+
+\campaign{Avanga Paathu Panga -- Complete Branding \& Marketing Campaign}{(Aalam Senior Living)}{Mar. 2026}
+\begin{itemize}
+  \item Built end-to-end branding across newspaper and TV ads, hoardings, posters and social creatives under one brand identity
+\end{itemize}
+
+%---------- Education ----------
+\section{EDUCATION \& CERTIFICATION}
+
+\edu{BCA -- Cyber Security}{Manipal University Jaipur}{Currently Pursuing}
+\edu{Higher Secondary Certificate (HSC)}{Tamil Nadu State Board}{2022}
+\edu{UI/UX Design Certification}{SDLC Institute, Coimbatore}{2025}
+
+\end{document}
